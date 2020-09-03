@@ -27,8 +27,12 @@
      ```
 
   4. Peticiones AJAX => HTTP Request; HTTP Request
-  5. Que es un JSON?
-
+  5. Que es un documento JSON?
+  6. Que es una Base de Datos y el modelado de Datos?
+     6.1. Tipos de Bases de Datos
+     - **Relacionales:** Cumplen reglas estricticas en la relacion de los datos / Solo pueden usar SQL como lenguaje de consulta / sus datos estan representados por tablas / Ejemplo: MySQL, PostgresSQL, MS SQL Server, otros
+     - **No Relacionales:** Tambien llamadas NoSQL porque pueden usar otros lenguages como consulta / sus datos esta representados como documentos / No siguen reglas estricticas de relación entre los datos / Ejemplo: MongoDB, ClearDB, otros
+     
 * JavaScript Moderno
   1. ECMAScript 5, 6 y 7 mas conocidas como ES5, ES6 y ES7
   2. Cual es el mejor FW para JS? y porque es ReactJS?
