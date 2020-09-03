@@ -1,13 +1,13 @@
 ## Contenido de la Fase 0
 
-* Lenguajes de Programación
+* **Lenguajes de Programación**
   1. Lenguajes de alto nivel.
   2. Plataformas.
   3. Interpretes y compiladores.
   4. Cliente y Servidor.
   5. Frameworks (FW) o Marco de Trabajo
 
-* Desarrollo Web Full Stack 
+* **Desarrollo Web Full Stack**
   1. Arquitectura de una Aplicacion Web ( Cliente - Servidor)
   2. Que es una applicación Web? (Front-End)
      
@@ -28,17 +28,17 @@
   4. Peticiones AJAX => HTTP Request; HTTP Request
   5. Que es un documento JSON?
   6. Que es una Base de Datos y el modelado de Datos?
-     6.1. Tipos de Bases de Datos
+     ### Tipos de Bases de Datos
      - **Relacionales:** Cumplen reglas estricticas en la relacion de los datos / Solo pueden usar SQL como lenguaje de consulta / sus datos estan representados por tablas / Ejemplos: MySQL, PostgresSQL, MS SQL Server, otros
      - **No Relacionales:** Tambien llamadas NoSQL porque pueden usar otros lenguajes como consulta / sus datos esta representados como documentos / No siguen reglas estricticas de relación entre los datos / Ejemplos: MongoDB, ClearDB, Cassandra, Redis, otros
      
-* JavaScript Moderno
+* **JavaScript Moderno**
   1. ECMAScript 5, 6 y 7 mas conocidas como ES5, ES6 y ES7
   2. Cual es el mejor FW para JS? y porque es ReactJS?
      - ReactJS y sus alternativas (AngularJS, Angualar 2 o VueJS)
   3. TypeScript WHAT??
 
-* Herramientas de desarrollo del Front-End y Back-End
+* **Herramientas de desarrollo del Front-End y Back-End**
   1. **Sublime Text 3** o **Visual Studio Code**(IDE para escribir código)
   2. **NodeJS** (para poder usar comandos NPM)=> https://nodejs.org/es/
   3. **Git** (Sistema de version de código)=> https://git-scm.com/downloads
