@@ -4,8 +4,7 @@
   1. Lenguajes de alto nivel.
   2. Plataformas.
   3. Interpretes y compiladores.
-  4. Cliente y Servidor.
-  5. Frameworks (FW) o Marco de Trabajo
+  4. Frameworks (FW) o Marco de Trabajo
 
 * **Desarrollo Web Full Stack**
   1. Arquitectura de una Aplicacion Web ( Cliente - Servidor)
