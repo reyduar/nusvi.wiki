@@ -8,8 +8,8 @@
   5. Frameworks (FW) o Marco de Trabajo
 
 * Desarrollo Web
-  1. Front-End vs Back-End
-  2. Que es una applicación Web 
+  1. Arquitectura de una Aplicacion Web ( Cliente - Servidor)
+  2. Que es una applicación Web? (Front-End)
      
      - Estructura de una applicación Web (Front-End)
      ```js
