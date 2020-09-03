@@ -7,17 +7,38 @@
   4. Cliente y Servidor.
   5. Frameworks (FW) o Marco de Trabajo
 
-* JavaScript Moderno
-  1. ECMAScript 5, 6 y 7 mas conocidas como ES5, ES6 y ES7
-  2. TypeScript WHAT??
-
-
 * Desarrollo Web
-  1. Estructura de una applicación Web
-
+  1. Front-End vs Back-End
+  2. Que es una applicación Web 
+     
+     - Estructura de una applicación Web (Front-End)
      ```js
      HTML=> Estructura / Elementos
      CSS=> Apariencia Visual
      JS=> Comportamiento
      ```
-  3. ReactJS y sus alternativas (AngularJS, Angualar 2 o VueJS)
+
+  3. Que es una API?
+     - Estructura de una API (Back-End)
+     ```js
+     Modelo=> Representacion de los datos del negocio / Mapeamiento de con las tablas de la Base de datos
+     Servicios=> Administrador de los datos / Proveedor de los datos a los controladores
+     Controladores=> Logica del Negocio / Proveedor de los recuros al Front-End
+     ```
+
+  4. Peticiones AJAX => HTTP Request; HTTP Request
+  5. Que es un JSON?
+
+* JavaScript Moderno
+  1. ECMAScript 5, 6 y 7 mas conocidas como ES5, ES6 y ES7
+  2. Cual es el mejor FW para JS? y porque es ReactJS?
+     - ReactJS y sus alternativas (AngularJS, Angualar 2 o VueJS)
+  3. TypeScript WHAT??
+
+* Herramientas de desarrollo
+  1. Sublime Text 3 (IDE para escribir código)
+  2. NodeJS (para poder usar comandos NPM)=> https://nodejs.org/es/
+  3. Git (Sistema de version de código)=> https://git-scm.com/downloads
+  4. GitHub (Respositorio para alojar nuestro código) => https://github.com/
+  5. CMD (consola de comandos de windows)=> ya viene en el windows
+  6. Navegador Chrome
