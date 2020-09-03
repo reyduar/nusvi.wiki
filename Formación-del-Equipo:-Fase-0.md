@@ -7,7 +7,7 @@
   4. Cliente y Servidor.
   5. Frameworks (FW) o Marco de Trabajo
 
-* Desarrollo Web
+* Desarrollo Web Full Stack 
   1. Arquitectura de una Aplicacion Web ( Cliente - Servidor)
   2. Que es una applicación Web? (Front-End)
      
@@ -36,11 +36,11 @@
   3. TypeScript WHAT??
 
 * Herramientas de desarrollo del Front-End y Back-End
-  1. Sublime Text 3 (IDE para escribir código)
-  2. NodeJS (para poder usar comandos NPM)=> https://nodejs.org/es/
-  3. Git (Sistema de version de código)=> https://git-scm.com/downloads
-  4. GitHub (Respositorio para alojar nuestro código) => https://github.com/
-  5. CMD (consola de comandos de windows)=> ya viene en el windows
-  6. Navegador Chrome (Ver nuestra Web Apps)
-  7. Postman (Acceso a los recurosos de una API) => https://www.postman.com/downloads/
-  8. Robo 3T (Administrador de Base de Datos MongoDB) https://robomongo.org/download
+  1. **Sublime Text 3** o **Visual Studio Code**(IDE para escribir código)
+  2. **NodeJS** (para poder usar comandos NPM)=> https://nodejs.org/es/
+  3. **Git** (Sistema de version de código)=> https://git-scm.com/downloads
+  4. **GitHub** (Respositorio para alojar nuestro código) => https://github.com/
+  5. **CMD** (consola de comandos de windows)=> ya viene en el windows
+  6. **Navegador Chrome** (Ver nuestra Web Apps)
+  7. **Postman** (Acceso a los recurosos de una API) => https://www.postman.com/downloads/
+  8. **Robo 3T** (Administrador de Base de Datos MongoDB) https://robomongo.org/download
