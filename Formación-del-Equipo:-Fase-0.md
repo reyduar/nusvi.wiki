@@ -5,14 +5,19 @@
   2. Plataformas.
   3. Interpretes y compiladores.
   4. Cliente y Servidor.
-  5. Framework (FW) o Marco de Trabajo
+  5. Frameworks (FW) o Marco de Trabajo
 
 * JavaScript Moderno
   1. ECMAScript 5, 6 y 7 mas conocidas como ES5, ES6 y ES7
   2. TypeScript WHAT??
 
+
 * Desarrollo Web
-  1. Estructura de una applicación Web 
+  1. Estructura de una applicación Web
+
+     ```js
      HTML=> Estructura / Elementos
      CSS=> Apariencia Visual
-     JavaScript (JS) => Comportamiento / ReactJS, Angular, VueJS
+     JS=> Comportamiento
+     ```
+  3. ReactJS y sus alternativas (AngularJS, Angualar 2 o VueJS)
