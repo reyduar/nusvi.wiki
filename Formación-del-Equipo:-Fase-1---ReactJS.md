@@ -1,4 +1,4 @@
-## Bienvenidos al mundo de JavaScript con ReactJS
+## Bienvenidos al mundo de ReactJS
 
 * **Nos acercamos a React**
   1. Hola Mundo React en CodeSandbox
