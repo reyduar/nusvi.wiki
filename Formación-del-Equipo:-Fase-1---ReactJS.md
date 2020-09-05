@@ -101,15 +101,13 @@ function App() {
 }
 
 export default App;
+
 ```
 
+###     Ejemplo de Diseño
+   
+![](https://i.postimg.cc/P5Jb1cmG/ejemplo-disenh.jpg)
 
-     ###     Ejemplo de Diseño
-     
-     ![](https://i.postimg.cc/P5Jb1cmG/ejemplo-disenh.jpg)
-
-
-***
 
 
 
