@@ -70,7 +70,7 @@ https://es.reactjs.org/
      - Que es el `hot reload`
 
    
-> Llegamos hasta y no metimos una sola linea de codigo en JavaScript :(  Muy Pronto!!
+> Llegamos hasta aca y no metimos una sola linea de codigo en JavaScript :(  Muy Pronto!!
 
 
   4. Tarea de Diseño: convertir nuesta app en un buscador parecido al de google
