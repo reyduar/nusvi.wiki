@@ -84,7 +84,7 @@ https://es.reactjs.org/
 
      ![](https://i.postimg.cc/htmW4Cfn/Desarrollo-Google-Mockup.jpg)
 
-````js
+```js
 import React from 'react';
 import logo from './logo.svg';
 import './App.css';
