@@ -5,13 +5,13 @@
 https://es.reactjs.org/
 
 * **Nos acercamos a React**
-  1. Hola Mundo React en CodeSandbox
-  2. Ejercicio Practico probando Sandbox
+  1. Hola Mundo React en CodeSandbox https://codesandbox.io
+  2. Ejercicio Práctico probando Sandbox 
      - Instrucciones
        1) En App.js modificar los valores del `<h1>` y `<h2>` con los siguientes textos respectivamente:
           - Hola Mundo React!
           - Hice mi primera applicacion web con Sandbox
-       2) En el archivo "index.js" agregarle al div el identificador cuadro de esta manera: `<div id="cuadro">`
+       2) En el archivo "index.js" agregar un content de tipo `<div>` con el id cuadro y que contenga el componente `<App />` asi  `<div id="cuadro"><App /></div>`
        3) Luego, en el archivo de estilos CSS, agregar el siguiente contenido (copiar y pegar):
          ```css
           #cuadro {
@@ -48,12 +48,12 @@ https://es.reactjs.org/
 
 * **Quiero mi entorno de desarrollo local como tiene Sandbox**
   1. Instalamos NodeJS + npm (https://nodejs.org/es/)
-  2. Abrimos la consola de windows (Windows + R Escribimos "cmd" en la pantallita ejecutat y presionamos Enter) y escribimos estos comandos;
+  2. Abrimos la terminal de windows (Windows + R Escribimos "cmd" en la pantallita ejecutar y presionamos Enter) y escribimos estos comandos;
      - npm -v 
      - node -v
   3. Instalamos Sublime Text o VS code.
 
-* Manos al codigo
+* Manos al código
   1. Creación de una aplicaciones, pasos iniciales:
      - Crear una carpeta en la unidad C: llamada "react-webapps" o "react-workspace"
      - Abrimos Sublime Text, agregamos la carpeta react-webapps como proyecto
