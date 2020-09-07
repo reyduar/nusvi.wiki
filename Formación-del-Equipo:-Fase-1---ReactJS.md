@@ -90,6 +90,7 @@ https://es.reactjs.org/
 import React from "react";
 import "./App.css";
 import miLogo from "./imagenes/llamas.jpg";
+import user from "./imagenes/user.svg";
 
 function App() {
   const buscar = () => {
@@ -98,6 +99,14 @@ function App() {
 
   return (
     <>
+      <div className="barra">
+        <ul className="avatar">
+          <li>
+            <img className="userImagen" src={user}></img>
+          </li>
+          <li className="userName">Usuario</li>
+        </ul>
+      </div>
       <div className="App">
         <div className="cabecera">
           <img className="imagenLogo" src={miLogo}></img>
@@ -110,8 +119,8 @@ function App() {
         </div>
       </div>
       <div>
-        <ul>
-          <li>
+        <ul className="lista">
+          <li className="listaFila">
             <img src="https://www.thecocktaildb.com/images/media/drink/v0at4i1582478473.jpg" />
             <h3>Abilene</h3>
             <p>
@@ -125,7 +134,7 @@ function App() {
             </p>
           </li>
 
-          <li>
+          <li className="listaFila">
             <img src="https://www.thecocktaildb.com/images/media/drink/xuxpxt1479209317.jpg" />
             <h3>Apello</h3>
             <p>
@@ -140,7 +149,7 @@ function App() {
             </p>
           </li>
 
-          <li>
+          <li className="listaFila">
             <img src="https://www.thecocktaildb.com/images/media/drink/3k9qic1493068931.jpg" />
             <h3>Avalon</h3>
             <p>
@@ -153,7 +162,7 @@ function App() {
             </p>
           </li>
 
-          <li>
+          <li className="listaFila">
             <img src="https://www.thecocktaildb.com/images/media/drink/yzva7x1504820300.jpg" />
             <h3>Addison</h3>
             <p>
@@ -170,10 +179,35 @@ function App() {
 
 export default App;
 
+
 ```
 
 ```css
 .App {
+  text-align: center;
+}
+
+.barra {
+  width: 100%;
+  height: 100px;
+  background-color: #cc1a00;
+}
+
+.avatar {
+  float: right;
+  margin-right: 20px;
+  list-style-type: none;
+}
+
+.userImagen {
+  margin: 2px;
+  width: 70px;
+  border-radius: 50%;
+}
+
+.userName {
+  font-weight: bold;
+  color: antiquewhite;
   text-align: center;
 }
 
@@ -220,7 +254,7 @@ export default App;
   padding: 0;
 }
 
-ul {
+.lista {
   list-style-type: none;
   width: 100%;
 }
@@ -229,22 +263,23 @@ h3 {
   font: bold 20px/1.5 Helvetica, Verdana, sans-serif;
 }
 
-li img {
+.listaFila > img {
   float: left;
   margin: 0 15px 0 0;
   width: 100px;
   border-radius: 50%;
 }
 
-li {
+.listaFila {
   padding: 10px;
   overflow: auto;
 }
 
-li:hover {
+.listaFila:hover {
   background: #eee;
   cursor: pointer;
 }
+
 
 ```
 
