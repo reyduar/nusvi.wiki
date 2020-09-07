@@ -46,7 +46,7 @@ https://es.reactjs.org/
        ```
       4) Comparte con el profesor la url de tu primera web app
 
-* **Quiero mi entorno de desarrollo local como tiene Sandbox**
+* **Quiero un entorno de desarrollo local como tiene Sandbox**
   1. Instalamos NodeJS + npm (https://nodejs.org/es/)
   2. Abrimos la terminal de windows (Windows + R Escribimos "cmd" en la pantallita ejecutar y presionamos Enter) y escribimos estos comandos;
      - npm -v 
