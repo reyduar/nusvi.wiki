@@ -108,7 +108,7 @@ export default App;
 
 ###     Ejemplo de Diseño
    
-![](https://i.postimg.cc/P5Jb1cmG/ejemplo-disenh.jpg)
+![](https://i.postimg.cc/tgw08Pn7/ejemplo-disenh.jpg)
 
 
 
