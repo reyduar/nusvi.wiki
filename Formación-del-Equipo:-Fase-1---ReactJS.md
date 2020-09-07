@@ -1,5 +1,7 @@
 ## Bienvenidos al mundo de ReactJS
 
+[Video de la Fase 1 - Parte 1 Introducción a React](https://gitlab.com/reya/videos-formacion/-/raw/master/Fase%201%20Parte%201.rar?inline=false)
+
 https://es.reactjs.org/
 
 * **Nos acercamos a React**
