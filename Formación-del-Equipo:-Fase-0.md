@@ -2,6 +2,8 @@
 
 [Video de la Fase 0 - Parte 1](https://gitlab.com/reya/videos-formacion/-/raw/master/Fase%200%20Parte%201.rar?inline=false)
 
+[Video de la Fase 0 - Parte 2](https://gitlab.com/reya/videos-formacion/-/raw/master/Fase%200%20Parte%202.rar?inline=false)
+
 * **Lenguajes de Programación**
   1. Lenguajes de alto nivel.
   2. Plataformas.
