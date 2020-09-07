@@ -87,22 +87,164 @@ https://es.reactjs.org/
      ![](https://i.postimg.cc/htmW4Cfn/Desarrollo-Google-Mockup.jpg)
 
 ```js
-import React from 'react';
-import logo from './logo.svg';
-import './App.css';
+import React from "react";
+import "./App.css";
+import miLogo from "./imagenes/llamas.jpg";
 
 function App() {
+  const buscar = () => {
+    alert("Estoy buscando");
+  };
+
   return (
-    <div className="App">
-    <img src=""></img>
-    <h1>Buscador de Tragos</h1>
-    <input placeholder="Buscar"></input>
-    <button>Buscar</button>
-    </div>
+    <>
+      <div className="App">
+        <div className="cabecera">
+          <img className="imagenLogo" src={miLogo}></img>
+          <h1>Recetas de Tragos</h1>
+          <input className="cajaTexto" placeholder="Buscar"></input>
+          <br />
+          <button onClick={buscar} className="button botonBuscar">
+            Buscar
+          </button>
+        </div>
+      </div>
+      <div>
+        <ul>
+          <li>
+            <img src="https://www.thecocktaildb.com/images/media/drink/v0at4i1582478473.jpg" />
+            <h3>Abilene</h3>
+            <p>
+              In a shaker half-filled with ice cubes, combine all of the
+              ingredients. Shake well. Strain into a cocktail glass. In a shaker
+              half-filled with ice cubes, combine all of the ingredients. Shake
+              well. Strain into a cocktail glass. In a shaker half-filled with
+              ice cubes, combine all of the ingredients. Shake well. Strain into
+              a cocktail glass. In a shaker half-filled with ice cubes, combine
+              all of the ingredients. Shake well. Strain into a cocktail glass.
+            </p>
+          </li>
+
+          <li>
+            <img src="https://www.thecocktaildb.com/images/media/drink/xuxpxt1479209317.jpg" />
+            <h3>Apello</h3>
+            <p>
+              Gering den 151 gefolgt von der 101, die mit einer Cola oder Dr.
+              Pepper Chaser serviert wird. Gering den 151 gefolgt von der 101,
+              die mit einer Cola oder Dr. Pepper Chaser serviert wird. Gering
+              den 151 gefolgt von der 101, die mit einer Cola oder Dr. Pepper
+              Chaser serviert wird. Gering den 151 gefolgt von der 101, die mit
+              einer Cola oder Dr. Pepper Chaser serviert wird. Gering den 151
+              gefolgt von der 101, die mit einer Cola oder Dr. Pepper Chaser
+              serviert wird.
+            </p>
+          </li>
+
+          <li>
+            <img src="https://www.thecocktaildb.com/images/media/drink/3k9qic1493068931.jpg" />
+            <h3>Avalon</h3>
+            <p>
+              Fill a tall glass with ice. Layer the Finlandia Vodka, lemon and
+              apple juices, Pisang Ambon, and top up with lemonade. Stir
+              slightly and garnish with a spiralled cucumber skin and a red
+              cherry. The cucumber provides zest and looks attractive. This
+              drink, created by Timo Haimi, took first prize in the 1991
+              Finlandia Vodka Long Drink Competition.
+            </p>
+          </li>
+
+          <li>
+            <img src="https://www.thecocktaildb.com/images/media/drink/yzva7x1504820300.jpg" />
+            <h3>Addison</h3>
+            <p>
+              Combine and shake all ingredients (except mint) with ice and
+              strain into an old-fashioned glass over ice cubes. Add the sprig
+              of mint and serve.
+            </p>
+          </li>
+        </ul>
+      </div>
+    </>
   );
 }
 
 export default App;
+
+```
+
+```css
+.App {
+  text-align: center;
+}
+
+.cabecera {
+  text-align: center;
+  background: black;
+  color: red;
+  font-size: 25px;
+}
+
+.imagenLogo {
+  height: 200px;
+  margin-left: 5px;
+  margin-top: 12px;
+}
+
+.cajaTexto {
+  width: 50%;
+  padding: 12px 20px;
+  margin: 8px 0;
+  box-sizing: border-box;
+}
+
+.button {
+  background-color: red;
+  border: none;
+  color: white;
+  padding: 15px 32px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 50px 2px;
+  cursor: pointer;
+}
+
+.botonBuscar {
+  border-radius: 4px;
+  border: none;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style-type: none;
+  width: 100%;
+}
+
+h3 {
+  font: bold 20px/1.5 Helvetica, Verdana, sans-serif;
+}
+
+li img {
+  float: left;
+  margin: 0 15px 0 0;
+  width: 100px;
+  border-radius: 50%;
+}
+
+li {
+  padding: 10px;
+  overflow: auto;
+}
+
+li:hover {
+  background: #eee;
+  cursor: pointer;
+}
 
 ```
 
