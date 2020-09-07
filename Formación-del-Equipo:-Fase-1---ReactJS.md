@@ -285,7 +285,7 @@ h3 {
 
 ###     Ejemplo de Diseño
    
-![](https://i.postimg.cc/tgw08Pn7/ejemplo-disenh.jpg)
+![](https://i.postimg.cc/8CTnjqZV/ejemplo-disenh.jpg)
 
 
 
