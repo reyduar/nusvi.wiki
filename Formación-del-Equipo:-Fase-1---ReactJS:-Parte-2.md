@@ -61,7 +61,7 @@
 
 * **Creamos nuestro primer componente en React**
   
-  + **Nota**: nosotros vamos a usar Functional Component con React Hooks; con esto vamos a evitar usar la metologia de POO con la que trabajaba React Antiguamente.
+  + **Nota**: nosotros vamos a usar `Functional Component` con `React Hooks`; con esto vamos a evitar usar la metologia de POO con la que trabajaba React Antiguamente.
 
 * **Comunicación entre componentes**
   1. Props: ¿Que son?
