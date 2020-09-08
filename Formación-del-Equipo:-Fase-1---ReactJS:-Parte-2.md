@@ -1,10 +1,11 @@
 ## Temas a tratar
 
 1. Visual Studio Code y extensiones recomendadas.
-2. Introducción a JavaScript ¿Cuanto JavaScript debo saber?
-3. Que son los componentes en React, diferencia entre Class Component y Functional Component.
-4. Creamos nuestro primer componente.
-5. Comunicación entre componentes
+2. Fundamentos de programación.
+3. Introducción a JavaScript ¿Cuanto JavaScript debo saber?
+4. Que son los componentes en React, diferencia entre Class Component y Functional Component.
+5. Creamos nuestro primer componente.
+6. Comunicación entre componentes
 
 ## Contenido
 
@@ -24,3 +25,43 @@
      * Generate-react-component
      * Prettier
      * EditorConfig for VS Code
+* **Fundamentos de programación**
+  1. Operadores, Lógicos -> NOT `!`, AND `&&`, OR `||` Relacionales ->`==`, `===`, `!=`, `>=`, `<=`, `>`, `<`, Matemáticos -> `*`, `/`, `+`, `-`, `**`
+  2. Tipos de datos de una variable -> `booleanos`, `numericos`, `strings` y `arrays`
+  3. Estructuras o flujos de control, Desiciones -> `if`, `else if`, `switch...break`, Ciclicas -> `for`, `for...in`, `while` la sentencia `break`. 
+
+* **Introducción a JavaScript ¿Cuanto JavaScript debo saber?**
+  
+  1. Variables, declaración con -> `var`, `let` y `const`, nombrarlas como camelCase -> `miVariable`, `soyUnaVariable`, `initialState`
+  2. Entorno o Scope de una variable.
+  3. Operaciones sobre strings -> concatenación con `+`, Template String `Hola ${nombre} ${apellido}`
+  4. Funciones, tipos de funciones:
+     
+     a) Function declaration y function expresion
+
+     b) Las arrow functions
+
+     c) Funciones con parametros
+
+     d) Funciones que retornan valores
+
+ 5. Objetos en JavaScript: Literal Object y Object constructor
+ 6. Destructoración de objetos: Object Destructuring
+ 7. Unir objetos: Object Literal Enhancement
+ 8. Arreglos: Operadores `forEach`, `map`, `find`, `filter`, `reduce` y `Object.keys`
+ 9. Spread Operator
+ 10. Funciones Asincronas ¿queee rayos es esooo?: Promises -> `new Promise`, `resolve`, `reject`, `.then` y `.catch` Ejemplo con `setTimeOut` 
+ 11. Promesas con Ajax: Ejemplo de una petición Ajax con `new XMLHttpRequest()`
+ 12. Programación Orientada a Objetos: POO -> Clases, Constructor, Metodos(funciones), Instancia(new), Herencia (extends)
+ 13. Exportar nuestras clases y funciones para compartir su comportamientos y evitar duplicar código
+ 
+### Volvemos al mundo React 
+
+* **Que son los componentes en React, diferencia entre Class Component y Functional Component**
+
+* **Creamos nuestro primer componente en React**
+  
+  + **Nota**: nosotros vamos a usar Functional Component con React Hooks; con esto vamos a evitar usar la metologia de POO con la que trabajaba React Antiguamente.
+
+* **Comunicación entre componentes**
+  1. Props: ¿Que son?
