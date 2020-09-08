@@ -35,7 +35,7 @@
   1. Variables, declaración con -> `var`, `let` y `const`, nombrarlas como camelCase -> `miVariable`, `soyUnaVariable`, `initialState`
   2. Entorno o Scope de una variable.
   3. Operaciones sobre strings -> concatenación con `+`, Template String `Hola ${nombre} ${apellido}`
-  4. Funciones, tipos de funciones:
+  4. Funciones, tipos de funciones -> como nombrar funciones camelCase -> `miFuncionBuscar()`:
      
      a) Function declaration y function expresion
 
