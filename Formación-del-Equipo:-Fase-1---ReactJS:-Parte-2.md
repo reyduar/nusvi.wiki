@@ -32,8 +32,8 @@
 
 * **Introducción a JavaScript ¿Cuanto JavaScript debo saber?**
   
-  1. Variables, declaración con -> `var`, `let` y `const`, nombrarlas como camelCase -> `miVariable`, `soyUnaVariable`, `initialState`
-  2. Entorno o Scope de una variable.
+  1. Variables, declaración con -> `var`, `let` y `const`, nombrarlas como camelCase -> `miVariable`, `soyUnaVariable`, `initialState` (Nosotros vamos a usar siempre LET Y CONST)
+  2. Entorno o Scope de una variable (local, global)
   3. Operaciones sobre strings -> concatenación con `+`, Template String `Hola ${nombre} ${apellido}`
   4. Funciones, tipos de funciones -> como nombrar funciones camelCase -> `miFuncionBuscar()`:
      
