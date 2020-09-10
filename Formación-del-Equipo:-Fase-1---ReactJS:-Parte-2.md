@@ -27,32 +27,80 @@
      * EditorConfig for VS Code
 * **Fundamentos de programación**
   1. Operadores, Lógicos -> NOT `!`, AND `&&`, OR `||` Relacionales ->`==`, `===`, `!=`, `>=`, `<=`, `>`, `<`, Matemáticos -> `*`, `/`, `+`, `-`, `**`
+
   2. Tipos de datos de una variable -> `booleanos`, `numericos`, `strings` y `arrays`
+
   3. Estructuras o flujos de control, Desiciones -> `if`, `else if`, `switch...break`, Ciclicas -> `for`, `for...in`, `while` la sentencia `break`. 
 
 * **Introducción a JavaScript ¿Cuanto JavaScript debo saber?**
   
-  1. Variables, declaración con -> `var`, `let` y `const`, nombrarlas como camelCase -> `miVariable`, `soyUnaVariable`, `initialState` (Nosotros vamos a usar siempre LET Y CONST)
+  1. Variables, declaración con -> `var`, `let` y `const`, nombrarlas como camelCase -> `miVariable`, `soyUnaVariable`, `initialState` 
+     
+     > Convención: Nosotros en React vamos a usar siempre `let` Y `const`
+
   2. Entorno o Scope de una variable (local, global)
+
   3. Operaciones sobre strings -> concatenación con `+`, Template String `Hola ${nombre} ${apellido}`
+
   4. Funciones, tipos de funciones -> como nombrar funciones camelCase -> `miFuncionBuscar()`:
      
-     a) Function declaration y function expresion
+     a) Function declaration `function fDec()=>{...}` y function expresion `const fExp = function() => {...}`
 
-     b) Las arrow functions
+     b) Las arrow functions `const fArr = () => ()`
 
-     c) Funciones con parametros
+     c) Funciones con parametros `const fArr = (param1, param2) => {console.log(param1, param2)}`
 
-     d) Funciones que retornan valores
+     d) Funciones que retornan valores `function fSuma(a,b)=>{return a+b;}` `const fSuma = (a, b) => (a+b)`
 
- 5. Objetos en JavaScript: Literal Object y Object constructor
+     > Convención: Nosotros en React vamos usar siempre arrow function para definir comportamientos en el componente y function declaration para definir componentes
+
+ 5. Objetos en JavaScript: Literal Object
+
+    > Nota: Literal Object; Es el mecanismo principal de manejo de datos en JavaScript, y tiene la misma estructura de una documento JSON.
+    
+    + Siempre se definen con `const`  y se puede acceder a sus valores con el nombre del atributo o campo(clave -> valor);
+    
+   ```js
+   const persona = {
+    nombre: "Ariel" ,
+    apellido: "Duarte",
+    profesion: "Arquitecto de Software",
+    cargos: ["Diseño", "Analisis", "Desarrollador"],
+    equipo: {
+      alias: "ZPuppies",
+      integrantes: ["Ivan", "Javier", "Jair"]
+    }
+   }
+    
+   let empleado = persona.nombre +" "+ persona.apellido;
+   console.log('Nombre del empleado: ', empleado);
+   ```
+
  6. Destructoración de objetos: Object Destructuring
+    + Es un mecanismo muy usado a partir de ES6 para acceder a los datos de un objeto
+    
+    ```js
+    let { nombre, apellido } = persona;
+    let empleado = `Nombre del empleado: ${nombre} ${apellido}`
+    console.log(empleado);
+
+    let { alias } = persona.equipo;
+    console.log("El nombre del equipo es :", alias);
+     
+    ``` 
+
  7. Unir objetos: Object Literal Enhancement
+
  8. Arreglos: Operadores `forEach`, `map`, `find`, `filter`, `reduce` y `Object.keys`
+
  9. Spread Operator
+
  10. Funciones Asincronas ¿queee rayos es esooo?: Promises -> `new Promise`, `resolve`, `reject`, `.then` y `.catch` Ejemplo con `setTimeOut` 
+
  11. Promesas con Ajax: Ejemplo de una petición Ajax con `new XMLHttpRequest()`
+
  12. Programación Orientada a Objetos: POO -> Clases, Constructor, Metodos(funciones), Instancia(new), Herencia (extends)
+
  13. Exportar nuestras clases y funciones para compartir su comportamientos y evitar duplicar código
  
 ### Volvemos al mundo React 
