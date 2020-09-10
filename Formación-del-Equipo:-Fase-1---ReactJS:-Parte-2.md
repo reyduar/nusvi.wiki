@@ -91,7 +91,7 @@
 
  7. Unir objetos: Object Literal Enhancement
 
- 8. Arreglos: Operadores `forEach`, `map`, `find`, `filter`, `reduce` y `Object.keys`
+ 8. Arreglos: Operadores `forEach`, `map`, `find`, `filter`, y `Object.keys`
 
  9. Spread Operator
 
