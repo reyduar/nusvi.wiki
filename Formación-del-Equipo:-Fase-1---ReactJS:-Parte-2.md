@@ -108,7 +108,7 @@
      canciones: ["Paranoid", "Planet Caravan", "Warning"],
     };
 
-    // Queremos agregar un nuvo item a la lista de canciones
+    // Queremos agregar un nuevo item a la lista de canciones
     const nuevaCancion = "Die Young";
     const { canciones } = banda;
     const nuevaListaCanciones = [...canciones, nuevaCancion];
@@ -132,7 +132,7 @@
      const genero = "doom";
      const canciones = ["Paranoid", "Planet Caravan", "Warning"];
 
-    // La operacion normal seria hacer esto, asignacion por campo
+    // La operacion normal seria asignacionar por campo
     const banda1 = {
      nombre: nombre,
      genero: genero,
@@ -219,7 +219,8 @@
  11. Exportar nuestras clases y funciones para compartir su comportamientos y evitar duplicar código
 
  12. Funciones Asincronas ¿queee rayos es esooo?: Promises -> `new Promise`, `resolve`, `reject`, `.then` y `.catch` Ejemplo con `setTimeOut`
-     ```js
+
+```js
      const aplicarDescuentos = new Promise((resolve, reject) => {
      setTimeout(() => {
        let descuento = true;
@@ -238,11 +239,11 @@
      .catch((error) => {
       console.error(error);
      });
-     ``` 
+``` 
 
  13. Promesas con Ajax: Ejemplo de una petición Ajax con `new XMLHttpRequest()`
      
-    ```js
+```js
      const obtenerListaPersonas = (cantidad) =>
      new Promise((resolve, reject) => {
       const api = `https://randomuser.me/api/?results=${cantidad}&nat=us`;
@@ -282,15 +283,13 @@
      },
        (error) => console.error(new Error("Hubo un error" + error))
      );
-
-   ```
+```
 
   14. Ejemplo de una petición Ajax con `fetch()` 
-
 > La API Fetch proporciona una interfaz JavaScript para acceder y manipular partes del canal HTTP, tales como peticiones y respuestas. También provee un método global fetch() que proporciona una forma fácil y lógica de obtener recursos de forma asíncrona por la red.
 > Este tipo de funcionalidad se conseguía previamente haciendo uso de XMLHttpRequest. Fetch proporciona una alternativa mejor que puede ser empleada fácilmente por otras tecnologías como Service Workers. Fetch también aporta un único lugar lógico en el que definir otros conceptos relacionados con HTTP como CORS y extensiones para HTTP.
 
-    ```js
+```js
       const obtenerListaPersonas = (cantidad) => {
           const url = `https://randomuser.me/api/?results=${cantidad}&nat=us`;
           return fetch(url).then((response) => response.json());
@@ -309,8 +308,8 @@
          },
        (error) => console.error(new Error("Hubo un error" + error))
       );
-      
-  ```
+
+```
  
 ### Volvemos al mundo React 
 
