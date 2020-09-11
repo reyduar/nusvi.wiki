@@ -214,8 +214,12 @@
     console.log(Object.keys(persona));
     ```
 
- 10. Funciones Asincronas ¿queee rayos es esooo?: Promises -> `new Promise`, `resolve`, `reject`, `.then` y `.catch` Ejemplo con `setTimeOut`
-     ````js
+ 10. Programación Orientada a Objetos: POO -> Clases, Constructor, Metodos(funciones), Instancia(new), Herencia (extends)
+
+ 11. Exportar nuestras clases y funciones para compartir su comportamientos y evitar duplicar código
+
+ 12. Funciones Asincronas ¿queee rayos es esooo?: Promises -> `new Promise`, `resolve`, `reject`, `.then` y `.catch` Ejemplo con `setTimeOut`
+     ```js
      const aplicarDescuentos = new Promise((resolve, reject) => {
      setTimeout(() => {
        let descuento = true;
@@ -236,11 +240,77 @@
      });
      ``` 
 
- 11. Promesas con Ajax: Ejemplo de una petición Ajax con `new XMLHttpRequest()`
+ 13. Promesas con Ajax: Ejemplo de una petición Ajax con `new XMLHttpRequest()`
+     
+    ```js
+     const obtenerListaPersonas = (cantidad) =>
+     new Promise((resolve, reject) => {
+      const api = `https://randomuser.me/api/?results=${cantidad}&nat=us`;
 
- 12. Programación Orientada a Objetos: POO -> Clases, Constructor, Metodos(funciones), Instancia(new), Herencia (extends)
+      // llamado a ajax
+      const xhr = new XMLHttpRequest();
 
- 13. Exportar nuestras clases y funciones para compartir su comportamientos y evitar duplicar código
+      // abrir la conexion
+      xhr.open("GET", api, true);
+
+     // send
+     xhr.send();
+
+     // load
+     xhr.onload = () => {
+      if (xhr.status === 200) {
+        resolve(JSON.parse(xhr.responseText));
+      } else {
+        reject(Error(xhr.statusText));
+      }
+
+      // opcional (on error)
+      xhr.onerror = (error) => reject(error);
+      };
+    });
+    
+    // Llamamos a la funcion promesa
+    let cantidad = 50;
+    obtenerListaPersonas(cantidad).then(
+    ({ results }) => {
+     console.log("====================================");
+     console.log("Resultado de la busqueda con");
+     console.log("====================================");
+       results.map((item) => {
+          console.log(`* ${item.name.first} ${item.name.last}`);
+       });
+     },
+       (error) => console.error(new Error("Hubo un error" + error))
+     );
+
+   ```
+
+  14. Ejemplo de una petición Ajax con `fetch()` 
+
+> La API Fetch proporciona una interfaz JavaScript para acceder y manipular partes del canal HTTP, tales como peticiones y respuestas. También provee un método global fetch() que proporciona una forma fácil y lógica de obtener recursos de forma asíncrona por la red.
+> Este tipo de funcionalidad se conseguía previamente haciendo uso de XMLHttpRequest. Fetch proporciona una alternativa mejor que puede ser empleada fácilmente por otras tecnologías como Service Workers. Fetch también aporta un único lugar lógico en el que definir otros conceptos relacionados con HTTP como CORS y extensiones para HTTP.
+
+    ```js
+      const obtenerListaPersonas = (cantidad) => {
+          const url = `https://randomuser.me/api/?results=${cantidad}&nat=us`;
+          return fetch(url).then((response) => response.json());
+      };
+
+     // Llamamos a la funcion fetch, que tambien es una promesa
+     let cantidad = 50;
+     obtenerListaPersonas(cantidad).then(
+        ({ results }) => {
+            console.log("====================================");
+            console.log("Resultado de la busqueda con Fetch");
+            console.log("====================================");
+            results.map((item) => {
+              console.log(`* ${item.name.first} ${item.name.last}`);
+            });
+         },
+       (error) => console.error(new Error("Hubo un error" + error))
+      );
+      
+  ```
  
 ### Volvemos al mundo React 
 
