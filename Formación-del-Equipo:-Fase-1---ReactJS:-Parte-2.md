@@ -88,12 +88,63 @@
     console.log("El nombre del equipo es :", alias);
      
     ``` 
+ 7. Spread Operator
 
- 7. Unir objetos: Object Literal Enhancement
+    ```js
+    // Ejemplos Spread Operator
+    let lenguajes = ["js", "css", "html"];
+    let frameworks = ["react", "laravel", "django"];
 
- 8. Arreglos: Operadores `forEach`, `map`, `find`, `filter`, y `Object.keys`
+    let combinationConcat = lenguajes.concat(frameworks);
+    console.log(combinationConcat);
 
- 9. Spread Operator
+    let combinationSpread = [...lenguajes, ...frameworks];
+    console.log(combinationSpread);
+
+    // Otro ejemplo
+    const banda = {
+     nombre: "Black Sabbath",
+     genero: "doom",
+     canciones: ["Paranoid", "Planet Caravan", "Warning"],
+    };
+
+    // Queremos agregar un nuvo item a la lista de canciones
+    const nuevaCancion = "Die Young";
+    const { canciones } = banda;
+    const nuevaListaCanciones = [...canciones, nuevaCancion];
+    const banda2 = { ...banda, canciones: nuevaListaCanciones };
+    console.log(banda2);
+     
+    ``` 
+
+ 
+ 8. Unir objetos: Object Literal Enhancement
+    ```js
+    // Nuestro modelo maneja asi los datos
+    // const banda = {
+    //   nombre: "...",
+    //   genero: "...",
+    //   canciones: [],
+    // };
+
+    // Datos de bandas que viene de algun formulario
+     const nombre = "Black Sabbath";
+     const genero = "doom";
+     const canciones = ["Paranoid", "Planet Caravan", "Warning"];
+
+    // La operacion normal seria hacer esto, asignacion por campo
+    const banda1 = {
+     nombre: nombre,
+     genero: genero,
+     canciones: canciones,
+    };
+
+    // Operaciones Enhacement
+    const banda2 = { nombre, genero, canciones };
+    console.log(banda2);
+    ```
+
+ 9. Arreglos: Operadores `forEach`, `map`, `find`, `filter`, y `Object.keys`
 
  10. Funciones Asincronas ¿queee rayos es esooo?: Promises -> `new Promise`, `resolve`, `reject`, `.then` y `.catch` Ejemplo con `setTimeOut` 
 
