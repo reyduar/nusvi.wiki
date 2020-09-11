@@ -215,10 +215,86 @@
     ```
 
  10. Programación Orientada a Objetos: POO -> Clases, Constructor, Metodos(funciones), Instancia(new), Herencia (extends)
+```js
+class Tarea {
+  constructor(nombre, prioridad, estado) {
+    this.nombre = nombre;
+    this.prioridad = prioridad;
+    this.estado = estado;
+  }
 
- 11. Exportar nuestras clases y funciones para compartir su comportamientos y evitar duplicar código
+  cambiarEstadoTarea(nuevoEstado) {
+    this.estado = nuevoEstado;
+  }
 
- 12. Funciones Asincronas ¿queee rayos es esooo?: Promises -> `new Promise`, `resolve`, `reject`, `.then` y `.catch` Ejemplo con `setTimeOut`
+  imprimirTarea() {
+    console.log("====================================");
+    console.log("Tarea: ", this.nombre);
+    console.log("Prioridad: ", this.prioridad);
+    console.log("Estado: ", this.estado);
+    console.log("====================================");
+  }
+}
+
+// Creamos el objeto
+let tarea1 = new Tarea("Preparar Mate", "Alta", "Pendiente");
+
+// Imprimimos el objeto
+tarea1.imprimirTarea();
+
+// Modificamos el estado
+tarea1.cambiarEstadoTarea("En progreso");
+
+// Imprimimos el objeto y vemos si cambio el estado
+tarea1.imprimirTarea();
+```
+
++ Ejemplo de Herencia
+```js
+class Tarea {
+  constructor(nombre, estado) {
+    this.nombre = nombre;
+    this.estado = estado;
+  }
+
+  cambiarEstadoTarea(nuevoEstado) {
+    this.estado = nuevoEstado;
+  }
+
+  imprimirTarea() {
+    console.log("====================================");
+    console.log("**************Tarea******************");
+    console.log("====================================");
+    console.log("Tarea: ", this.nombre);
+    console.log("Estado: ", this.estado);
+  }
+}
+
+// Ejemplo de Herencia
+class AsignacionTarea extends Tarea {
+  constructor(responsable, nombre, estado) {
+    super(nombre, estado);
+    this.responsable = responsable;
+  }
+
+  // Reutizamos el metodo imprimirTarea() tarea que esta en el padre
+  imprimirTareaResponsable() {
+    this.imprimirTarea();
+    console.log("Responsable: ", this.responsable);
+  }
+}
+
+// Creamos una instancia de la clase
+let asignacionTarea = new AsignacionTarea(
+  "Ariel Duarte",
+  "Limpieza de codigo",
+  "En Progreso"
+);
+
+asignacionTarea.imprimirTareaResponsable();
+```
+
+ 11. Funciones Asincronas ¿queee rayos es esooo?: Promises -> `new Promise`, `resolve`, `reject`, `.then` y `.catch` Ejemplo con `setTimeOut`
 
 +  https://lemoncode.net/lemoncode-blog/2018/1/29/javascript-asincrono
 
@@ -243,7 +319,7 @@
      });
 ``` 
 
- 13. Promesas con Ajax: Ejemplo de una petición Ajax con `new XMLHttpRequest()`
+ 12. Promesas con Ajax: Ejemplo de una petición Ajax con `new XMLHttpRequest()`
      
 ```js
      const obtenerListaPersonas = (cantidad) =>
@@ -287,7 +363,7 @@
      );
 ```
 
-  14. Ejemplo de una petición Ajax con `fetch()` 
+  13. Ejemplo de una petición Ajax con `fetch()` 
 > La API Fetch proporciona una interfaz JavaScript para acceder y manipular partes del canal HTTP, tales como peticiones y respuestas. También provee un método global fetch() que proporciona una forma fácil y lógica de obtener recursos de forma asíncrona por la red.
 > Este tipo de funcionalidad se conseguía previamente haciendo uso de XMLHttpRequest. Fetch proporciona una alternativa mejor que puede ser empleada fácilmente por otras tecnologías como Service Workers. Fetch también aporta un único lugar lógico en el que definir otros conceptos relacionados con HTTP como CORS y extensiones para HTTP.
 
@@ -313,7 +389,7 @@
 
 ```
 
-15. Imprimir la lista en el HTML
+14. Imprimir la lista en el HTML
 
 ```js
 const obtenerListaPersonas = (cantidad) => {
