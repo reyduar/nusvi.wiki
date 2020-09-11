@@ -145,6 +145,74 @@
     ```
 
  9. Arreglos: Operadores `forEach`, `map`, `find`, `filter`, y `Object.keys`
+    ```js
+    const personas = [
+      { nombre: "David", edad: 36, aprendiendo: "Reactjs" },
+      { nombre: "Ace", edad: 18, aprendiendo: "HTML" },
+      { nombre: "Jake", edad: 15, aprendiendo: "PHP" },
+      { nombre: "Kate", edad: 41, aprendiendo: "Java" },
+      { nombre: "Claudette", edad: 32, aprendiendo: "Angular" },
+       { nombre: "Jeff", edad: 21, aprendiendo: "Vuejs" },
+     ];
+
+     // Ejemplo de forEach
+     console.log("====================================");
+     console.log("Lista de Personas:");
+     console.log("====================================");
+     personas.forEach((persona) => {
+       console.log(`* ${persona.nombre} Edad: ${persona.edad}`);
+     });
+
+     // Ejemplo de map operator
+     console.log("====================================");
+     console.log("Lista de Personas:");
+     console.log("====================================");
+     personas.map((persona) => {
+       console.log(`* ${persona.nombre}`);
+     });
+
+     const nuevaLista = personas.map((persona) => {
+     let mayorDeEdad = true;
+     if (persona.edad > 18) {
+       mayorDeEdad = true;
+     }
+     return {
+       ...persona,
+       esAdulto: mayorDeEdad,
+      };
+    });
+
+    console.log("====================================");
+    console.log("Nueva Lista de Personas con un campo si es mayor:");
+    console.log("====================================");
+    personas.forEach((persona) => {
+      console.log(`* ${persona.nombre} ${persona.esAdulto ? "Es un adulto" : "Es menor de edad"}`);
+    });
+
+    // Ejemplo de filter operator
+    const mayores = personas.filter((personas) => {
+      return personas.edad > 40;
+    });
+
+    console.log("====================================");
+    console.log("Personas Mayores a 40:");
+    console.log("====================================");
+    mayores.map((persona) => {
+     console.log(`* ${persona.nombre}`);
+    });
+
+    // Ejemplo de find operator
+    const resultadoDeLaBusqueda = personas.find((persona) => {
+      return persona.nombre === "Ace";
+    });
+
+    console.log(resultadoDeLaBusqueda);
+
+    // Ejemplo de Object.keys
+    // El Object.keys, podria ser util para verificar si exise una clave en json
+    const persona = { nombre: "Carlos", edad: 55, profesion: "Desarrollador Web" };
+    console.log(Object.keys(persona));
+    ```
 
  10. Funciones Asincronas ¿queee rayos es esooo?: Promises -> `new Promise`, `resolve`, `reject`, `.then` y `.catch` Ejemplo con `setTimeOut` 
 
