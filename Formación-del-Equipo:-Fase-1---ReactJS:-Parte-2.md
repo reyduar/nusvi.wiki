@@ -220,6 +220,8 @@
 
  12. Funciones Asincronas ¿queee rayos es esooo?: Promises -> `new Promise`, `resolve`, `reject`, `.then` y `.catch` Ejemplo con `setTimeOut`
 
++  https://lemoncode.net/lemoncode-blog/2018/1/29/javascript-asincrono
+
 ```js
      const aplicarDescuentos = new Promise((resolve, reject) => {
      setTimeout(() => {
@@ -309,6 +311,40 @@
        (error) => console.error(new Error("Hubo un error" + error))
       );
 
+```
+
+15. Imprimir la lista en el HTML
+
+```js
+const obtenerListaPersonas = (cantidad) => {
+  const url = `https://randomuser.me/api/?results=${cantidad}&nat=us`;
+  return fetch(url).then((response) => response.json());
+};
+
+const imprimirHTML = (personas) => {
+  let listaHtml = "";
+  personas.forEach((persona) => {
+    listaHtml += `
+    <li>
+      <img src="${persona.picture.thumbnail}"></img> ${persona.name.first} ${persona.name.last}
+    </li>
+    `;
+  });
+  html = `
+     <h1>Lista de Personas</h1>
+     <ul>${listaHtml}</ul>
+     
+     `;
+  const contenerApp = document.querySelector("#app");
+  contenerApp.innerHTML = html;
+};
+
+// Llamamos a la funcion fetch y imprimimos los resultado en el HTML
+let cantidad = 10;
+obtenerListaPersonas(cantidad).then(
+  ({ results }) => imprimirHTML(results),
+  (error) => console.error(new Error("Hubo un error" + error))
+);
 ```
  
 ### Volvemos al mundo React 
