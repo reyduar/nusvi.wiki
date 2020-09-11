@@ -214,7 +214,27 @@
     console.log(Object.keys(persona));
     ```
 
- 10. Funciones Asincronas ¿queee rayos es esooo?: Promises -> `new Promise`, `resolve`, `reject`, `.then` y `.catch` Ejemplo con `setTimeOut` 
+ 10. Funciones Asincronas ¿queee rayos es esooo?: Promises -> `new Promise`, `resolve`, `reject`, `.then` y `.catch` Ejemplo con `setTimeOut`
+     ````js
+     const aplicarDescuentos = new Promise((resolve, reject) => {
+     setTimeout(() => {
+       let descuento = true;
+
+       if (descuento) {
+         resolve("Descuento aplicado!");
+       } else {
+         reject("No se puede aplicar el desuento.");
+       }
+      }, 5000);
+     });
+
+     aplicarDescuentos.then((resultado) => {
+       console.log(resultado);
+     })
+     .catch((error) => {
+      console.error(error);
+     });
+     ``` 
 
  11. Promesas con Ajax: Ejemplo de una petición Ajax con `new XMLHttpRequest()`
 
