@@ -20,11 +20,13 @@
 
   2. Extensiones recomedadas para el desarrollo con React
      
+     * JavaScript (ES6) code snippets
      * Bracket Pair Colorizer
      * Reactjs code Snippets
      * Generate-react-component
      * Prettier
      * EditorConfig for VS Code
+
 * **Fundamentos de programación**
   1. Operadores, Lógicos -> NOT `!`, AND `&&`, OR `||` Relacionales ->`==`, `===`, `!=`, `>=`, `<=`, `>`, `<`, Matemáticos -> `*`, `/`, `+`, `-`, `**`
 
@@ -60,7 +62,7 @@
     
     + Siempre se definen con `const`  y se puede acceder a sus valores con el nombre del atributo o campo(clave -> valor);
     
-   ```js
+```js
    const persona = {
     nombre: "Ariel" ,
     apellido: "Duarte",
@@ -72,25 +74,25 @@
     }
    }
     
-   let empleado = persona.nombre +" "+ persona.apellido;
-   console.log('Nombre del empleado: ', empleado);
-   ```
+let empleado = persona.nombre +" "+ persona.apellido;
+console.log('Nombre del empleado: ', empleado);
+```
 
  6. Destructoración de objetos: Object Destructuring
     + Es un mecanismo muy usado a partir de ES6 para acceder a los datos de un objeto
     
-    ```js
+```js
     let { nombre, apellido } = persona;
     let empleado = `Nombre del empleado: ${nombre} ${apellido}`
     console.log(empleado);
 
     let { alias } = persona.equipo;
     console.log("El nombre del equipo es :", alias);
-     
-    ``` 
+``` 
+
  7. Spread Operator
 
-    ```js
+```js
     // Ejemplos Spread Operator
     let lenguajes = ["js", "css", "html"];
     let frameworks = ["react", "laravel", "django"];
@@ -115,11 +117,12 @@
     const banda2 = { ...banda, canciones: nuevaListaCanciones };
     console.log(banda2);
      
-    ``` 
+``` 
 
  
  8. Unir objetos: Object Literal Enhancement
-    ```js
+ 
+```js
     // Nuestro modelo maneja asi los datos
     // const banda = {
     //   nombre: "...",
@@ -142,10 +145,11 @@
     // Operaciones Enhacement
     const banda2 = { nombre, genero, canciones };
     console.log(banda2);
-    ```
+```
 
  9. Arreglos: Operadores `forEach`, `map`, `find`, `filter`, y `Object.keys`
-    ```js
+
+```js
     const personas = [
       { nombre: "David", edad: 36, aprendiendo: "Reactjs" },
       { nombre: "Ace", edad: 18, aprendiendo: "HTML" },
@@ -212,7 +216,7 @@
     // El Object.keys, podria ser util para verificar si exise una clave en json
     const persona = { nombre: "Carlos", edad: 55, profesion: "Desarrollador Web" };
     console.log(Object.keys(persona));
-    ```
+```
 
  10. Programación Orientada a Objetos: POO -> Clases, Constructor, Metodos(funciones), Instancia(new), Herencia (extends)
 ```js
