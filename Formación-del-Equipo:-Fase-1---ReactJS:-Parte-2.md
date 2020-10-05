@@ -7,6 +7,8 @@
 5. Creamos nuestro primer componente.
 6. Comunicación entre componentes
 
+[Video de la Fase 2 - Parte 1: VS Code y Fundamentos de Programación](https://gitlab.com/reya/videos-formacion/-/raw/master/Fase%202%20Parte%201.rar?inline=false)
+
 ## Contenido
 
 * **Visual Studio Code y extensiones recomendadas.**
