@@ -42,9 +42,59 @@
      
      > Convención: Nosotros en React vamos a usar siempre `let` Y `const`
 
-  2. Entorno o Scope de una variable (local, global)
+  2. Entorno o Scope de una variable (Diferencia entre var, let y const)
 
-  3. Operaciones sobre strings -> concatenación con `+`, Template String `Hola ${nombre} ${apellido}`
+```js
+// Scope VAR
+
+var musica = "Rock";
+
+if (musica) {
+  var musica = "Electro";
+  console.log("Dentro del IF ", musica);
+}
+console.log("Fuera del IF ", musica);
+
+// Scope LET
+
+let comida = "Empanada";
+
+if (comida) {
+  let comida = "Sopa";
+  console.log("Dentro del IF ", comida);
+  comida = "Pizza";
+  console.log("Dentro del IF ", comida);
+}
+console.log("Fuera del IF ", comida);
+
+// Scope CONST
+
+const color = "Rojo";
+
+if (color) {
+  const color = "Verde";
+  console.log("Dentro del IF ", color);
+}
+console.log("Fuera del IF ", color);
+
+```
+
+  3. Operaciones de concatenación de Strings
+
+```js
+// Concatenacion de cadenas
+const nombre = "Ariel";
+const apellido = "Duarte";
+
+// Ejemplo con operador +
+let nombreCompleto = nombre + " " + apellido;
+console.log(nombreCompleto);
+
+// Ejemplo Template String
+nombreCompleto = `${nombre} ${apellido}`;
+console.log(nombreCompleto);
+
+```
 
   4. Funciones, tipos de funciones -> como nombrar funciones camelCase -> `miFuncionBuscar()`:
      
