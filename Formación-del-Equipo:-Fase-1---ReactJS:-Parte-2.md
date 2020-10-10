@@ -1,3 +1,17 @@
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Introducción a JavaScript</h1>
+  </body>
+  <script src="app.js"></script>
+</html>
+```
+
 ## Temas a tratar
 
 1. Visual Studio Code y extensiones recomendadas.
