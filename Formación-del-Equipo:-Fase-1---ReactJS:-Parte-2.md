@@ -22,6 +22,7 @@
 6. Comunicación entre componentes
 
 [Video de la Fase 2 - Parte 1: VS Code y Fundamentos de Programación](https://gitlab.com/reya/videos-formacion/-/raw/master/Fase%202%20Parte%201.rar?inline=false)
+[Video de la Fase 2 - Parte 2: Introducción a JavaScript](https://gitlab.com/reya/videos-formacion/-/raw/master/Fase%202%20Parte%202%20-%20JavaScript%20Intro.rar?inline=false)
 
 ## Contenido
 
