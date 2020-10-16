@@ -1,17 +1,3 @@
-```html
-<!DOCTYPE html>
-<html>
-  <head>
-    <meta charset="utf-8" />
-    <title>Document</title>
-  </head>
-  <body>
-    <h1>Introducción a JavaScript</h1>
-  </body>
-  <script src="app.js"></script>
-</html>
-```
-
 ## Temas a tratar
 
 1. Visual Studio Code y extensiones recomendadas.
@@ -21,8 +7,8 @@
 5. Creamos nuestro primer componente.
 6. Comunicación entre componentes
 
-[Video de la Fase 2 - Parte 1: VS Code y Fundamentos de Programación](https://gitlab.com/reya/videos-formacion/-/raw/master/Fase%202%20Parte%201.rar?inline=false)
-[Video de la Fase 2 - Parte 2: Introducción a JavaScript](https://gitlab.com/reya/videos-formacion/-/raw/master/Fase%202%20Parte%202%20-%20JavaScript%20Intro.rar?inline=false)
++ [Video de la Fase 2 - Parte 1: VS Code y Fundamentos de Programación](https://gitlab.com/reya/videos-formacion/-/raw/master/Fase%202%20Parte%201.rar?inline=false)
++ [Video de la Fase 2 - Parte 2: Introducción a JavaScript](https://gitlab.com/reya/videos-formacion/-/raw/master/Fase%202%20Parte%202%20-%20JavaScript%20Intro.rar?inline=false)
 
 ## Contenido
 
@@ -52,6 +38,20 @@
   3. Estructuras o flujos de control, Desiciones -> `if`, `else if`, `switch...break`, Ciclicas -> `for`, `for...in`, `while` la sentencia `break`. 
 
 * **Introducción a JavaScript ¿Cuanto JavaScript debo saber?**
+
+```html
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Document</title>
+  </head>
+  <body>
+    <h1>Introducción a JavaScript</h1>
+  </body>
+  <script src="app.js"></script>
+</html>
+```
   
   1. Variables, declaración con -> `var`, `let` y `const`, nombrarlas como camelCase -> `miVariable`, `soyUnaVariable`, `initialState` 
      
