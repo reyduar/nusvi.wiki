@@ -123,6 +123,28 @@ console.log(nombreCompleto);
 
      > Convención: Nosotros en React vamos usar siempre arrow function para definir comportamientos en el componente y function declaration para definir componentes
 
+```js
+// Ejemplo de una funcion
+
+const resta = (numero1, numero2) => (numero1 - numero2);
+
+let total = 180;
+
+total = suma(total, 300);
+
+total = resta(total, 50);
+
+console.log("El total final es: " + total);
+
+function suma(numero1, numero2) {
+  return numero1 + numero2;
+}
+
+ function multiplicar(numero1, numero2) {
+   return numero1 * numero2;
+}
+```
+
  5. Objetos en JavaScript: Literal Object
 
     > Nota: Literal Object; Es el mecanismo principal de manejo de datos en JavaScript, y tiene la misma estructura de una documento JSON.
