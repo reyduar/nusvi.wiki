@@ -308,7 +308,15 @@ console.log('Nombre del empleado: ', empleado);
     console.log(Object.keys(persona));
 ```
 
- 10. Programación Orientada a Objetos: POO -> Clases, Constructor, Metodos(funciones), Instancia(new), Herencia (extends)
+ 10. Paradigmas de Programación
+
+ **¿Qué es un paradigma de programación?** Es un estilo de programación, una forma de pensar sobre la construcción de software. Un paradigma de  programación no se refiere a un lenguaje específico sino a una forma de programar, una metodología. Algunos idiomas facilitan la escritura en algunos paradigmas pero no en otros.
+
+**La programación funcional (FP)** es un paradigma de programación, un estilo de construcción de la estructura y los elementos de los programas de computadora, que trata la computación como la evaluación de funciones matemáticas y evita el estado cambiante y los datos mutables.
+
+**La programación orientada a objetos (OOP)** es un paradigma de programación basado en el concepto de" objetos ", que puede contener datos, en forma de campos, a menudo conocidos como atributos; y código, en forma de procedimientos, a menudo conocidos como métodos
+
+### Programación Orientada a Objetos: Clases, Constructor, Metodos(funciones), Instancia(new), Herencia (extends)
 ```js
 class Tarea {
   constructor(nombre, prioridad, estado) {
