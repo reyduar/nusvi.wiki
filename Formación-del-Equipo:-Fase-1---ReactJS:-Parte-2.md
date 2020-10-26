@@ -10,6 +10,7 @@
 + [Video de la Fase 2 - Parte 1: VS Code y Fundamentos de Programación](https://gitlab.com/reya/videos-formacion/-/raw/master/Fase%202%20Parte%201.rar?inline=false)
 + [Video de la Fase 2 - Parte 2: Introducción a JavaScript](https://gitlab.com/reya/videos-formacion/-/raw/master/Fase%202%20Parte%202%20-%20JavaScript%20Intro.rar?inline=false)
 + [Video de la Fase 2 - Parte 3: JavaScript Funciones y Objetos](https://gitlab.com/reya/videos-formacion/-/raw/master/Fase%202%20Parte%203%20-%20JavaScript%20Funciones%20y%20Objetos.rar?inline=false)
++ [Video de la Fase 2 - Parte 3: JavaScript Operaciones sobre Arreglos](https://gitlab.com/reya/videos-formacion/-/raw/master/Fase%202%20Parte%204%20-%20JavaScript%20Operaciones%20sobre%20Arreglos.rar?inline=false)
 
 ## Contenido
 
