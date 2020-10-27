@@ -238,7 +238,21 @@ console.log('Nombre del empleado: ', empleado);
     console.log(banda2);
 ```
 
- 9. Arreglos: Operadores `forEach`, `map`, `find`, `filter`, y `Object.keys`
+ 9. Funciones sobre arreglos en ES5 y ES6 
+
+    9.1 Funciones de iteración `forEach()`, `map()`.
+
+    9.2 Funciones de filtro/busqueda `find()`, `filter()`, `includes()`, `indexOf()`, `some()`.
+
+    9.3 Funciones de Ordenamiento `sort()`.
+
+    9.5 Función `reduce()`: acumulador.
+
+    9.6 Funciónes para agregar/eliminar items `push()`, `splice()`.
+
+    9.7 Función `Object.keys`: Devuelve las keys (campos) de un array de objetos.
+
+> Mas funciones sobre arreglos -> https://developer.mozilla.org/es/docs/Web/JavaScript/Referencia/Objetos_globales/Array
 
 ```js
     const personas = [
