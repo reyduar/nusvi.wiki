@@ -209,7 +209,6 @@ console.log('Nombre del empleado: ', empleado);
     console.log(banda2);
      
 ``` 
-
  
  8. Unir objetos: Object Literal Enhancement
  
@@ -331,7 +330,128 @@ console.log('Nombre del empleado: ', empleado);
 
 **La programación orientada a objetos (OOP)** es un paradigma de programación basado en el concepto de" objetos ", que puede contener datos, en forma de campos, a menudo conocidos como atributos; y código, en forma de procedimientos, a menudo conocidos como métodos
 
-### Programación Orientada a Objetos: Clases, Constructor, Metodos(funciones), Instancia(new), Herencia (extends)
+## Programación Funcional
+
+Como hemos resaltado antes, se trata de un paradigma de programación; un estilo de construir la estructura y elementos de una aplicación, viendo la computación como la evaluación de funciones matemáticas, huyendo de aquellas prácticas que provocan cambios de estado y mutación de los datos.
+
+- ¿Que rayos es eso? ... 😵 (con voz de Breakman)
+
+Si no te has enterado es normal, acostumbrado a una única manera de programar, es complicado comprenderlo de forma teórica, pero vamos con un ejemplo práctico:
+
+Así es como a la mayoría nos enseñaron a programar por defecto (de manera imperativa):
+
+```js
+const numbers = [1, 2, 3, 4];
+let doubled = [];
+
+for(let i=0; i<numbers.length; i++){
+  doubled.push(numbers[i]*2);
+}
+
+console.log(doubled) //==> [2, 4, 6, 8]
+```
+
+Así es como se haría de forma declarativa (usando programación funcional):
+
+```js
+const numbers = [1, 2, 3, 4];
+const doubled = numbers.map(n => n*2);
+
+console.log(doubled) //==> [2, 4, 6, 8];
+```
+
+En ambos ejemplos nuestro objetivo era obtener el doble de cada valor de un array. En la primera versión imperativa, usamos un contador que es nuestro estado de recorrido del primer array `for(let i=0; i<numbers.length; i++)` para saber dónde insertar el doble de cada valor en el segundo array `doubled.push(numbers[i]*2)`. 
+
+Con la manera declarativa nos olvidamos del contador y nos centramos en especificar la función que queremos aplicar `numbers.map(n => n*2)`. Es decir, cuando usamos programación declarativa, las sentencias declaran QUÉ hacer, delegando en otra función, pero no CÓMO hacerlo, a diferencia de la programación imperativa. 
+
+**Principios de la Programación Funcional:**
+
+    * Asegurar inmutabilidad de los datos con los que trabaja tu aplicación.
+    * Usar funciones puras.
+    * Uso de funciones de orden superior.  
+    * Uso del currying.
+    * Composición de funciones.
+
+### Inmutabilidad 
+Algo es inmutable cuando no se puede modificar.
+
+En el contexto de la programación, una variable es inmutable cuando su valor no se puede modificar. Y un objeto lo es cuando su estado no puede ser actualizado tras la creación del objeto.
+
+Es por tanto una forma de asegurarnos que nuestro objeto no se modifica en lugares inesperados, afectando con ello la ejecución de nuestro programa.
+
+```js
+// Ejemplo de un dato mutado
+let foo = [1, 2, 3];
+let bar = foo;
+bar.push(10000);
+
+console.log(foo) // el Objeto Original esta mutado
+console.log(bar); // Nuevo Objeto
+
+// Un solucion de ES6 para evitar la mutación del datos
+let foo = [1, 2, 3];
+let bar = [...foo, 10000];
+console.log(foo); // Objeto original
+console.log(bar); // Nuevo Objeto
+```
+
+### Funciones puras
+
+Una función pura es aquella cuyo resultado será siempre el mismo para un mismo valor de entrada, es decir, es determinista y sólo depende del argumento recibido; tiene transparencia referencial. Además no tiene efectos colaterales (no modifica ninguna variable global ni local).
+
+```js
+function double(n) {
+  return n * 2;
+}
+```
+
+Está funcion recibe un parametro de entrada 'n' que no se modifica (no muta), y devuelve siempre el mismo resultado para ese valor de entrada.
+
+Algunos indicadores de que una función es impura son:
+
+    No tiene argumentos de entrada.
+    No devuelve ningún valor.
+    Usa 'this'.
+    Usa variables globales.
+
+Ejemplos de funciones impuras son:
+
+```js
+// Impura: Devuelve void y modifica el entorno.
+console.log("Hola");
+
+// Impura: No tiene argumento de entrada y su resultado es no determinista.
+Math.random();
+
+// Impura: Modifica el array como efecto colateral.
+array.splice(2, 3);
+```
+
+El uso de funciones puras en lugar de funciones o métodos impuros nos asegura que nuestros datos no se vean alterados accidentalmente, además, como podrás apreciar mejor posteriormente, hace que nuestro código se descomponga en funciones más reutilizables y fáciles de testear, y tendrá una mayor legibilidad.
+
+### Funciones de orden superior
+
+![](https://images.squarespace-cdn.com/content/v1/56cdb491a3360cdd18de5e16/1504964297295-LZW1O0Y74EFVNZ00NPRK/ke17ZwdGBToddI8pDm48kKFcR3l26f9cN3F_7nRWb6JZw-zPPgdn4jUwVcJE1ZvWEtT5uBSRWt4vQZAgTJucoTqqXjS3CfNDSuuf31e0tVEHYIGXmdyWqjByq32HCsJTS0f7u11j_ayOIrnAeaZpdFtO8nJtk629tZGIWiyY3XQ/PF_JS.png?format=1000w)
+
+Las funciones de orden superior son aquellas que reciben una o más funciones como argumento o bien devuelven funciones como resultado. Nos interesan porque nos permiten reutilizar la forma de ejecutar otras funciones. En especial nos serán muy útiles map, filter y reduce, los pilares de la programación funcional en JavaScript, su interés principal está en usarlo sobre arrays.
+
+    * **map**: El resultado conserva la forma del argumento de entrada, probablemente con diferente tipo.
+    * **filter**: El resultado tendrá la misma forma que el argumento de entrada, probablemente de menor longitud.
+    * **reduce**: El resultado puede quedar totalmente transformado.
+
+```js
+[1, 2, 3].map(n => n+1); // => [2, 3, 4]
+
+[1, 2, 3].filter(n => n>1); // => [2, 3]
+
+[1, 2, 3].reduce((acc, n) => acc + n, 0);
+// 0 + 1 => 1
+// 1 + 2 => 3
+// 3 + 3 => 6
+// => 6
+```
+
+## Programación Orientada a Objetos: Clases, Constructor, Metodos(funciones), Instancia(new), Herencia (extends)
 ```js
 class Tarea {
   constructor(nombre, prioridad, estado) {
