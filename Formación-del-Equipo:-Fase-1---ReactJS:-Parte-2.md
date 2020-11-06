@@ -152,7 +152,7 @@ function suma(numero1, numero2) {
 
  5. Objetos en JavaScript: Literal Object
 
-    > Nota: Literal Object; Es el mecanismo principal de manejo de datos en JavaScript, y tiene la misma estructura de una documento JSON.
+    > Nota: Literal Object; Es el mecanismo principal de manejo de datos en JavaScript, y tiene la misma estructura de un documento JSON.
     
     + Siempre se definen con `const`  y se puede acceder a sus valores con el nombre del atributo o campo(clave -> valor);
     
