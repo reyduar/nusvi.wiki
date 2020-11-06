@@ -27,10 +27,10 @@
   2. Extensiones recomedadas para el desarrollo con React
      
      * JavaScript (ES6) code snippets
-     * Bracket Pair Colorizer
+     * Bracket Pair Colorizer 2
      * Reactjs code Snippets
      * Generate-react-component
-     * Prettier
+     * Prettier - Code formatter
      * EditorConfig for VS Code
 
 * **Fundamentos de programación**
