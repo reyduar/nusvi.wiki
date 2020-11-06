@@ -22,9 +22,9 @@
 
      a) Con el comando `cd` nos movemos hasta la carpeta del proyecto.
 
-     b) Ahí ejecutamos el comando: `code .`, se abre VS Code con nuestro codigo fuente.
+     b) Ahí ejecutamos el comando: `code .`, se abre VS Code con nuestro código fuente.
 
-  2. Extensiones recomedadas para el desarrollo con React
+  2. Extensiones recomendadas para el desarrollo con React
      
      * JavaScript (ES6) code snippets
      * Bracket Pair Colorizer 2
@@ -33,12 +33,14 @@
      * Prettier - Code formatter
      * EditorConfig for VS Code
 
+
+
 * **Fundamentos de programación**
   1. Operadores, Lógicos -> NOT `!`, AND `&&`, OR `||` Relacionales ->`==`, `===`, `!=`, `>=`, `<=`, `>`, `<`, Matemáticos -> `*`, `/`, `+`, `-`, `**`
 
   2. Tipos de datos de una variable -> `booleanos`, `numericos`, `strings` y `arrays`
 
-  3. Estructuras o flujos de control, Desiciones -> `if`, `else if`, `switch...break`, Ciclicas -> `for`, `for...in`, `while` la sentencia `break`. 
+  3. Estructuras o flujos de control, Decisiones -> `if`, `else if`, `switch...break`, Cíclicas -> `for`, `for...in`, `while` la sentencia `break`. 
 
 * **Introducción a JavaScript ¿Cuanto JavaScript debo saber?**
 
@@ -120,7 +122,7 @@ console.log(nombreCompleto);
 
      b) Las arrow functions `const fArr = () => ()`
 
-     c) Funciones con parametros `const fArr = (param1, param2) => {console.log(param1, param2)}`
+     c) Funciones con parámetros `const fArr = (param1, param2) => {console.log(param1, param2)}`
 
      d) Funciones que retornan valores `function fSuma(a,b)=>{return a+b;}` `const fSuma = (a, b) => (a+b)`
 
@@ -242,13 +244,13 @@ console.log('Nombre del empleado: ', empleado);
 
     9.1 Funciones de iteración `forEach()`, `map()`.
 
-    9.2 Funciones de filtro/busqueda `find()`, `filter()`, `includes()`, `indexOf()`, `some()`.
+    9.2 Funciones de filtro/búsqueda `find()`, `filter()`, `includes()`, `indexOf()`, `some()`.
 
     9.3 Funciones de Ordenamiento `sort()`.
 
     9.5 Función `reduce()`: acumulador.
 
-    9.6 Funciónes para agregar/eliminar items `push()`, `splice()`.
+    9.6 Funciones para agregar/eliminar items `push()`, `splice()`.
 
     9.7 Función `Object.keys`: Devuelve las keys (campos) de un array de objetos.
 
@@ -406,7 +408,7 @@ function double(n) {
 }
 ```
 
-Está funcion recibe un parametro de entrada 'n' que no se modifica (no muta), y devuelve siempre el mismo resultado para ese valor de entrada.
+Esta función recibe un parámetro de entrada 'n' que no se modifica (no muta), y devuelve siempre el mismo resultado para ese valor de entrada.
 
 Algunos indicadores de que una función es impura son:
 
