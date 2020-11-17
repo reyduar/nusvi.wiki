@@ -13,6 +13,7 @@
 + [Video de la Fase 2 - Parte 4: JavaScript Operaciones sobre Arreglos](https://gitlab.com/reya/videos-formacion/-/raw/master/Fase%202%20Parte%204%20-%20JavaScript%20Operaciones%20sobre%20Arreglos.rar?inline=false)
 + [Fase 2 Parte 5: JavaScript - Mas Funciones sobre Arreglos - kickoff Tech talks](https://gitlab.com/reya/videos-formacion/-/raw/master/Fase%202%20Parte%205%20-%20Mas%20Funciones%20sobre%20Arreglos%20-%20kickoff%20Tech%20talks.rar?inline=false)
 + [Fase 2 Parte 6: JavaScript - Programación Funcional](https://gitlab.com/reya/videos-formacion/-/raw/master/Fase%202%20Parte%206%20-%20Programacion%20funcional.rar?inline=false)
++ [Fase 2 Parte 7: JavaScript - POO](https://gitlab.com/reya/videos-formacion/-/raw/master/Fase%202%20Parte%207%20-%20POO.rar?inline=false)
 
 ## Contenido
 
