@@ -455,7 +455,7 @@ Las funciones de orden superior son aquellas que reciben una o más funciones co
 // => 6
 ```
 
-## Programación Orientada a Objetos: Clases, Constructor, Metodos(funciones), Instancia(new), Herencia (extends)
+## Programación Orientada a Objetos: Clases, Constructor, Atributos(Campos), Metodos(funciones), Instancia(new), Herencia (extends)
 ```js
 class Tarea {
   constructor(nombre, prioridad, estado) {
