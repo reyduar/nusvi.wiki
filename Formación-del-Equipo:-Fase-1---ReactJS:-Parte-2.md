@@ -28,6 +28,7 @@
 
   2. Extensiones recomendadas para el desarrollo con React
      
+     * Vscode-icons
      * JavaScript (ES6) code snippets
      * Bracket Pair Colorizer 2
      * Reactjs code Snippets
