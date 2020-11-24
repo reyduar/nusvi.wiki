@@ -246,7 +246,7 @@ https://firebase.google.com/docs/firestore/manage-data/add-data?authuser=0#updat
 const [modoEdicion, setModoEdicion] = React.useState(false)
 ```
 
-````html
+```html
 <div className="col-md-6">
     <h3>
     {
