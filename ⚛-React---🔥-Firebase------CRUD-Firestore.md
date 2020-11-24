@@ -102,9 +102,14 @@ React.useEffect(() => {
 #### Si queremos mostrarlo en el html usamos el useState
 
 ```js
-const [tareas, setTareas] = React.useState([])
+import React, { useState, useEffect } from "react";
+import { firebase } from "./fireabase";
+```
 
-React.useEffect(() => {
+```js
+const [tareas, setTareas] = useState([]);
+
+   useEffect(() => {
 
     const obtenerDatos = async () => {
         const db = firebase.firestore()
@@ -160,35 +165,33 @@ React.useEffect(() => {
 https://firebase.google.com/docs/firestore/manage-data/add-data?authuser=0
 
 ```js
-const [tarea, setTarea] = React.useState('')
+import React, { useState, useEffect } from "react";
+import { firebase } from "./fireabase";
+```
 
+```js
 const agregar = async (e) => {
-    e.preventDefault()
-    if(!tarea.trim()){
-        console.log('sin texto')
-        return
+    e.preventDefault();
+    if (!tarea.trim()) {
+      console.log("sin texto");
+      return;
     }
-    console.log(tarea)
-// Llamada a la api
-try {
-    const db = firebase.firestore()
-    const nuevaTarea = {
+    console.log(tarea);
+
+    // Llamada a la api para agregar con .add()
+    try {
+      const db = firebase.firestore();
+      const nuevaTarea = {
         name: tarea,
-        status: 'TODO'
-    }
-    const data = await db.collection('tareas').add({
-        name: tarea,
-        status: 'TODO'
-    })
-    setTareas([
-        ...tareas,
-        {id: data.id, ...nuevaTarea }
-    ])
-    setTarea('')
+        status: "TODO",
+      };
+      const data = await db.collection("tareas").add(nuevaTarea);
+      setTareas([...tareas, { id: data.id, ...nuevaTarea }]);
+      setTarea("");
     } catch (error) {
-       console.log(error)
+      console.log(error);
     }
-}
+  };
 ```
 
 ```html
