@@ -276,7 +276,7 @@ const [modoEdicion, setModoEdicion] = React.useState(false)
 </div>
 ```
 
-````html
+```html
 <button 
     className="btn btn-warning btn-sm float-right mr-2"
     onClick={() => activarEdicion(item)}
@@ -291,7 +291,6 @@ const activarEdicion = (item) => {
     setTarea(item.name)
     setId(item.id)
 }
-
 ```
 
 ```html
@@ -299,7 +298,7 @@ const activarEdicion = (item) => {
 ```
 
 
-````js
+```js
 const editar = async (e) => {
     e.preventDefault()
     if(!tarea.trim()){
@@ -322,5 +321,4 @@ const editar = async (e) => {
       console.log(error)
     }
 }
-
 ```
