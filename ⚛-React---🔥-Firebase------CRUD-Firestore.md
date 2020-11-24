@@ -38,7 +38,7 @@ npm i firebase
 
 ### Registar la aplicación en Firebase
 
-1. Dentro de Firebase vamos a configuración del proyecto, es el icono de una tuerca ⚙ que se encuentra a la derecha de 🏚 Información General
+1. Dentro de Firebase vamos a `Configuración del proyecto`, es el icono de una tuerca ⚙ que se encuentra a la derecha de 🏚 Información General
 2. Vamos a la sección de `Tus aplicaciones` y seleccionamos el boton de enlace **</>**
 3. En la seccion **Añadir Firebase a tu aplicación web**, le damos un apodo a nuestra aplicación por ejemplo `my-crud-react-app`
 4. Le damos el botón de Registrar Aplicación y no envia a la seccion de **Añadir SDK de Firebase**
@@ -479,3 +479,193 @@ export default App;
 ```
 
 ### Deployamos nuestro CRUD al Hosting Firebase
+
+1. Corremos este comando para generar la carpeta `build` del proyecto
+
+```js
+npm run build
+```
+
+2. Vamos a Firebase en el dashboard y buscamos el menu `Hosting` 
+
+3. En Hosting le damos al botón `Empezar` y no manda a la seccion de `Configurar Firebase Hosting`
+
+4. Aca hacemos los pasos para instalar Instalar CLI de Firebase en el equipo de forma global; copiamos el comando y lo corremos en al terminal
+
+```js
+npm install -g firebase-tools
+```
+
+5. Una vez instalado el `firebase-tools` le damos `Siguiente` y nos manda a la seccion `Inicializar tu proyecto` y hacemos lo que nos dice las instrucciones;
+
+#### Inicia sesión en Google
+
+Abre una ventana de terminal y accede al directorio "principal" de la aplicación web serial el nuestro \crud-firestore y corremos el comando login el cual no abre la ventana de autenticación de google y nos logueamos con nuestra cuenta de google que esta asociada al Firebase.
+
+```js
+firebase login
+```
+
+al final si todo esta bien le muestra esta ventana y ya tiene conectado firebase con su react app
+
+[![firebase-collection.jpg](https://i.postimg.cc/MHwk3LCw/firebase-collection.jpg)](https://postimg.cc/PpSFPSfV)
+
+#### Inicia tu proyecto
+
+Ejecuta este comando desde el directorio "principal" de tu aplicación:
+
+```js
+firebase init
+```
+Nos muestra;
+```
+* You are currently outside your home directory
+? Are you ready to proceed? (Y/n)`
+```
+le damos Y y Enter y nos muestra;
+
+```
+? Are you ready to proceed? Yes
+? Which Firebase CLI features do you want to set up for this folder? Press Space to select features, then Enter to confirm your choices. 
+ ( ) Database: Deploy Firebase Realtime Database Rules
+ (*) Firestore: Deploy rules and create indexes for Firestore
+ ( ) Functions: Configure and deploy Cloud Functions
+>(*) Hosting: Configure and deploy Firebase Hosting sites
+ ( ) Storage: Deploy Cloud Storage security rules
+ ( ) Emulators: Set up local emulators for Firebase features
+ ( ) Remote Config: Get, deploy, and rollback configurations for Remote Config
+```
+Con la tecla ESPACIO seleccionamos las opciones `Firestore: Deploy...` y `Hosting: Configure and deploy....` y le damos a ENTER y nos muestra;
+
+```
+=== Project Setup
+
+First, let's associate this project directory with a Firebase project.
+You can create multiple project aliases by running firebase use --add,
+but for now we'll just set up a default project.
+
+? Please select an option: (Use arrow keys)
+> Use an existing project
+  Create a new project
+  Add Firebase to an existing Google Cloud Platform project
+  Don't set up a default project
+```
+Seleccionamos `Use an existing project` y ENTER y nos muestra;
+
+```
+? Please select an option: Use an existing project
+? Select a default Firebase project for this directory: (Use arrow keys)
+> crud-react-firebase-8f4ee (crud-react-firebase)
+```
+Y seleccionamos nuestro proyecto y le damos ENTER nos muestra;
+
+```
+=== Firestore Setup
+
+Firestore Security Rules allow you to define how and when to allow
+requests. You can keep these rules in your project directory
+and publish them with firebase deploy.
+
+? What file should be used for Firestore Rules? (firestore.rules)
+```
+Le damos a ENTER para crear el rules file y nos muestra;
+
+```
+Firestore indexes allow you to perform complex queries while
+maintaining performance that scales with the size of the result
+set. You can keep index definitions in your project directory
+and publish them with firebase deploy.
+
+? What file should be used for Firestore indexes? (firestore.indexes.json)
+```
+
+Y le damos ENTER para crear el indexes file y nos muestra;
+
+```
+=== Hosting Setup
+
+Your public directory is the folder (relative to your project directory) that
+will contain Hosting assets to be uploaded with firebase deploy. If you
+have a build process for your assets, use your build's output directory.
+
+? What do you want to use as your public directory? (public)
+```
+
+Aca nos pide el directorio donde se compilo nuestra app y lo tenemos todo en la carpeta `build`, por tanto escribimos "build" y le damos ENTER 
+
+```
+? Configure as a single-page app (rewrite all urls to /index.html)? (y/N)
+```
+
+y nos pregunta si esto es un single page applicaction y escribimos `y`  y ENTER
+
+```
+Set up automatic builds and deploys with GitHub? (y/N)
+```
+
+Aca le damos N ya que no estamos trabajando con GitHub todavia y ENTER
+
+```
+File build/index.html already exists. Overwrite? (y/N)
+```
+
+Nos pregunta si queremos sobrecribir el index.html y le damos que no (N) y ENTER y nos muestra un resumen de todo lo que hicimos.
+
+importante que al final nos diga `Firebase initialization complete!` ( ͡🔥 ͜ʖ ͡🔥)✊
+
+```
+=== Hosting Setup
+
+Your public directory is the folder (relative to your project directory) that
+will contain Hosting assets to be uploaded with firebase deploy. If you
+have a build process for your assets, use your build's output directory.
+
+? What do you want to use as your public directory? build
+? Configure as a single-page app (rewrite all urls to /index.html)? Yes
+? Set up automatic builds and deploys with GitHub? No
+? File build/index.html already exists. Overwrite? No
+i  Skipping write of build/index.html
+
+i  Writing configuration info to firebase.json...
+i  Writing project information to .firebaserc...
+
++  Firebase initialization complete!
+```
+
+#### Desplegar en Firebase Hosting
+
+Volvemos a Firebase le damos `Siguiente` y nos mueve a la seccion de `Desplegar en Firebase Hosting` donde copiamos el comando y ejecutamos desde el directorio "principal" de la aplicación:
+
+```js
+firebase deploy
+```
+
+
+Nos muestra el siguiente mensaje si todo salio OK en donde lo mas importante es el `Hosting URL: https://crud-react-firebase-8f4ee.web.app`
+que es de donde podemos acceder a la app ツ
+
+```
+=== Deploying to 'crud-react-firebase-8f4ee'...
+
+i  deploying firestore, hosting
+i  firestore: reading indexes from firestore.indexes.json...
+i  cloud.firestore: checking firestore.rules for compilation errors...
++  cloud.firestore: rules file firestore.rules compiled successfully
++  firestore: deployed indexes in firestore.indexes.json successfully
+i  firestore: latest version of firestore.rules already up to date, skipping upload...
+i  hosting[crud-react-firebase-8f4ee]: beginning deploy...
+i  hosting[crud-react-firebase-8f4ee]: found 16 files in build
++  hosting[crud-react-firebase-8f4ee]: file upload complete
++  firestore: released rules firestore.rules to cloud.firestore
+i  hosting[crud-react-firebase-8f4ee]: finalizing version...
++  hosting[crud-react-firebase-8f4ee]: version finalized
+i  hosting[crud-react-firebase-8f4ee]: releasing new version...
++  hosting[crud-react-firebase-8f4ee]: release complete
+
++  Deploy complete!
+
+Project Console: https://console.firebase.google.com/project/crud-react-firebase-8f4ee/overview
+Hosting URL: https://crud-react-firebase-8f4ee.web.app
+```
+
+[![00-crud-app-firebase.jpg](https://i.postimg.cc/wvKVYR95/00-crud-app-firebase.jpg)](https://postimg.cc/2qwv46b3)
