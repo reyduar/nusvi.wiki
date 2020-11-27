@@ -537,7 +537,7 @@ let asignacionTarea = new AsignacionTarea(
 asignacionTarea.imprimirTareaResponsable();
 ```
 
- 11. Funciones Asincronas ¿queee rayos es esooo?: Promises -> `new Promise`, `resolve`, `reject`, `.then` y `.catch` Ejemplo con `setTimeOut`
+ 11. Funciones Asincronas: Promises -> `new Promise`, `resolve`, `reject`, `.then` y `.catch` Ejemplo con `setTimeOut`
 
 +  https://lemoncode.net/lemoncode-blog/2018/1/29/javascript-asincrono
 
