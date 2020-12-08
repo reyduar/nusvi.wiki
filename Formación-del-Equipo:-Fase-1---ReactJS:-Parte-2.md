@@ -15,6 +15,7 @@
 + [Fase 2 Parte 6: JavaScript - Programación Funcional](https://gitlab.com/reya/videos-formacion/-/raw/master/Fase%202%20Parte%206%20-%20Programacion%20funcional.rar?inline=false)
 + [Fase 2 Parte 7: JavaScript - POO](https://gitlab.com/reya/videos-formacion/-/raw/master/Fase%202%20Parte%207%20-%20POO.rar?inline=false)
 + [Fase 2 Parte 8: JavaScript - Promesas](https://gitlab.com/reya/videos-formacion/-/raw/master/Fase%202%20Parte%208%20-%20Promesas.rar?inline=false)
++ [Fase 2 Parte 9: JavaScript - Fetch](https://gitlab.com/reya/videos-formacion/-/raw/master/Fase%202%20Parte%209%20-%20Fetch.rar?inline=false)
 
 ## Contenido
 
