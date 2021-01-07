@@ -1,7 +1,7 @@
 ### Creamos una react app para conectar con el firestore
 
-[🕵 Codigo Fuente del Proyecto](https://github.com/reyduar/React-Firebase-TasksApp)
-[Videos Part 1 - Parte 2](https://gitlab.com/reya/videos-formacion/-/raw/master/Fase%203%20Part%201%20-%20React%20+%20Firebase.rar?inline=false)
++ [🕵 Codigo Fuente del Proyecto](https://github.com/reyduar/React-Firebase-TasksApp)
++ [Videos Part 1 - Parte 2](https://gitlab.com/reya/videos-formacion/-/raw/master/Fase%203%20Part%201%20-%20React%20+%20Firebase.rar?inline=false)
 
 ```
 npx create-react-app crud-firestore
