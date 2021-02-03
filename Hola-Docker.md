@@ -1,5 +1,3 @@
-# Hola Docker
-
 ## Contenido
 > * ¿De qué va esto? - Conceptos Básicos
 > * Ejercicios en Play With Docker
