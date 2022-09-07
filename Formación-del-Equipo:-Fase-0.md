@@ -28,7 +28,7 @@
      Servicios=> Administrador de los datos / Proveedor de los datos a los controladores
      Controladores=> Logica del Negocio / Proveedor de los recuros al Front-End
      ```
-  4. Peticiones AJAX => HTTP Request; HTTP Request
+  4. Peticiones AJAX => HTTP Request; HTTP Response
   5. Que es un documento JSON?
   6. Que es una Base de Datos y el modelado de Datos?
      ### Tipos de Bases de Datos
