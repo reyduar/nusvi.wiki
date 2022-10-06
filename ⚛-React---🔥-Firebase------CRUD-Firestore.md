@@ -53,11 +53,11 @@ import firebase from 'firebase/app'
 import 'firebase/firestore'
 
 const firebaseConfig = {
-    apiKey: "AIzaSyA3X1diBFZPzZZpEs8zaJLAFIQwmBHRsfM",
+    apiKey: "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx",
     authDomain: "crud-react-firebase-8f4ee.firebaseapp.com",
-    databaseURL: "https://crud-react-firebase-8f4ee.firebaseio.com",
-    projectId: "crud-react-firebase-8f4ee",
-    storageBucket: "crud-react-firebase-8f4ee.appspot.com",
+    databaseURL: "https://crud-react-firebase-xxxxxxxxx.firebaseio.com",
+    projectId: "crud-react-firebase-xxxxxx",
+    storageBucket: "crud-react-firebase-xxxxxxxxxxx.appspot.com",
     messagingSenderId: "232074208526",
     appId: "1:232074208526:web:5987846963050ccd03235f"
 };
